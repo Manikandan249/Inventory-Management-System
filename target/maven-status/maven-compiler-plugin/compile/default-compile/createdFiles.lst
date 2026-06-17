@@ -1,0 +1,6 @@
+com\inventory\dao\ProductDAO.class
+com\inventory\model\Product.class
+com\inventory\service\InventoryService.class
+com\inventory\main\Main.class
+com\inventory\util\DatabaseConnection.class
+com\inventory\util\ProductNotFoundException.class
